@@ -1,36 +1,120 @@
-# Visualizing Housing Market Trends: An Analysis of Sale Prices and Features using Tableau
+📊 Visualizing Housing Market Trends
+An Analysis of Sale Prices and Features using Tableau
+🔍 Project Overview
 
-## Project Description
+This project was developed to help understand the key factors influencing housing prices and sales trends. By analyzing comprehensive housing data—such as renovation history, property features, and structural attributes—the project uncovers meaningful insights into market behavior.
 
-This project was developed for ABC Company to address the challenges of understanding the factors that influence house prices and sales trends. By analyzing comprehensive housing data, including total sales by years since renovation, house age distribution by the number of bathrooms, bedrooms, and floors, and the impact of renovations on house age, the project aims to uncover key market insights. Tableau is used to visualize and interpret patterns in the housing market, informing strategic decisions, optimizing pricing strategies, and enhancing overall market competitiveness. Key stakeholders include real estate analysts, marketing teams, and company executives.
+Using Tableau, interactive dashboards were created to visualize trends and patterns, enabling stakeholders to make data-driven decisions, optimize pricing strategies, and improve market competitiveness.
 
-## Scenarios
+🎯 Objectives
 
-### Scenario 1: Overall Data Overview
+Analyze the relationship between house features and sale prices
 
-This visualization presents a summary of the dataset, showing the count of transformed housing data records, the average sales price, and the total basement area in square feet. It provides a quick snapshot of the dataset's scale and key metrics, giving stakeholders a foundational understanding of the data being analyzed.
+Understand the impact of renovations on property value
 
-### Scenario 2: Total Sales by Years Since Renovation
+Identify trends in housing inventory and buyer preferences
 
-This histogram illustrates the distribution of total sales based on the number of years since a house was renovated. The bars represent different sales price bins, highlighting how recently renovated houses correlate with varying price ranges. This scenario helps stakeholders understand the impact of renovations on house prices and identify trends in buyer preferences for renovated homes.
+Deliver insights through interactive visual dashboards
 
-### Scenario 3: Distribution of House Age by Renovation Status
+📈 Key Visualizations & Scenarios
+🔹 Scenario 1: Overall Data Summary
 
-This pie chart shows the distribution of houses based on their age and renovation status. Each segment represents a different age group, offering insight into how house age is spread across the dataset and the proportion of renovated versus non-renovated houses. This visualization assists in assessing the age characteristics of the housing inventory and the prevalence of renovations.
+Provides a high-level overview of the dataset, including:
 
-### Scenario 4: House Age Distribution by Number of Bathrooms, Bedrooms, and Floors
+Total number of records
 
-This grouped bar chart displays the distribution of house ages categorized by the number of bathrooms, bedrooms, and floors. It shows how houses of different ages are distributed according to these attributes, offering a detailed view of how house features vary with age. This scenario helps stakeholders identify patterns in housing characteristics and preferences related to house features over time.
+Average sale price
 
-## Project Plan
+Total basement area
 
-The project follows a structured workflow to deliver actionable insights:
+👉 Helps stakeholders quickly understand dataset scale and key metrics.
 
-- **Data Collection:** Collect the dataset and connect it with Tableau.
-- **Data Preparation:** Prepare and clean the data for visualization.
-- **Data Visualizations:** Build visualizations and design a responsive dashboard.
-- **Storyboard:** Create a storyboard to present the analysis flow.
-- **Performance Testing:** Validate the utilization of data filters, calculation fields, and the number of visualizations.
-- **Web Integration:** Publish the dashboard and embed the story in a UI built with Flask.
+🔹 Scenario 2: Sales vs Years Since Renovation
 
+A histogram showing how sale prices vary with the number of years since renovation.
 
+👉 Insight:
+
+Recently renovated homes often fall into higher price ranges
+
+Helps identify buyer preference trends
+
+🔹 Scenario 3: House Age & Renovation Distribution
+
+A pie chart representing:
+
+Distribution of houses by age groups
+
+Renovated vs non-renovated properties
+
+👉 Insight:
+
+Evaluates age composition of housing inventory
+
+Shows renovation penetration in the market
+
+🔹 Scenario 4: House Features vs Age Distribution
+
+A grouped bar chart analyzing:
+
+Number of bathrooms
+
+Bedrooms
+
+Floors
+against house age
+
+👉 Insight:
+
+Reveals how property features vary with age
+
+Helps understand structural trends over time
+
+🛠️ Project Workflow
+1. Data Collection
+
+Gathered housing dataset
+
+Connected data source with Tableau
+
+2. Data Preparation
+
+Cleaned and transformed data
+
+Created calculated fields and filters
+
+3. Data Visualization
+
+Built interactive charts and dashboards
+
+Ensured responsiveness and usability
+
+4. Storyboarding
+
+Designed a structured narrative flow
+
+Presented insights in a logical sequence
+
+5. Performance Optimization
+
+Optimized filters and calculations
+
+Ensured efficient dashboard performance
+
+6. Deployment & Integration
+
+Published dashboard online
+
+Integrated with a Flask-based web interface
+
+👥 Stakeholders
+
+Real Estate Analysts
+
+Marketing Teams
+
+Business Executives
+
+🚀 Outcome
+
+The project provides actionable insights into housing market dynamics, enabling better decision-making in pricing, marketing strategies, and investment planning.
